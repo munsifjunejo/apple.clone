@@ -1,0 +1,338 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* #nav-list {
+ background-color: bisque;
+ height: 30px;
+ width: 100vh;
+} */
+.nav-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 40px;
+    width: 100vw;
+    list-style: none;
+    /* background-color: rgb(246, 241, 241); */
+    padding:  0px 120px;
+    font-size: 15px;
+    background-color: transparent;
+}
+
+.nav-bar {
+    cursor: pointer;
+}
+
+.hero-img {
+    background-image: url(./assets/hero_bts_2025__kjxalx8t7ia2_small_2x\ \(1\).jpg);
+    height: 600px;
+    width: 100vw;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+
+
+}
+
+#content-1 {
+    background-color: #007aff;
+    height: 140px;
+    width: 210px;
+    font-size: 35px;
+    font-weight: 600;
+    border-radius: 20%;
+    padding: 10px 15px;
+    padding-bottom: 20px;
+    /* text-align: center;
+    justify-content: center; */
+    margin-top: 50PX; 
+    color: white;
+}
+
+#content-2 {
+    background-color: #007aff;
+    height: 32px;
+    width: 210px;
+    font-size: 19px;
+    font-weight: 600;
+    border-radius: 25px;
+    padding: 5px;
+    text-align: center;
+    justify-content: center;
+    margin-top: 10PX; 
+    color: white;
+}
+
+#content-3 {
+    background-color: #007aff;
+    height: 190px;
+    width: 210px;
+    font-size: 35px;
+    font-weight: 600;
+    border-radius: 20%;
+    padding: 10px 15px;
+    /* text-align: center;
+    justify-content: center; */
+    margin-top: 15PX; 
+    color: white; 
+}
+
+#btn {
+    width: 75px;
+    height: 30px;
+    margin-top: 20px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 50px;
+    background-color: transparent;
+    margin-left: 68px;
+    border: 1px solid #007aff;
+}
+
+.sec-1-content:hover {
+    cursor: pointer;
+
+}
+
+#btn:hover{
+    background-color: #007aff;
+    color: white;
+    cursor: pointer;
+} 
+
+.section-2 {
+    background-image: url(./assets/hero_iphone_family__fuz5j2v5xx6y_small_2x.jpg);
+    height: 800px;
+    width: 100vw;
+    margin-top: 5px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+  
+}
+
+.headline-sec2 {
+    font-size: 60px;
+    line-height: 1.125;
+    font-weight: 600;
+    margin-top: 70px;
+    margin-left: 130px;
+
+}
+
+.subhead-sec2 {
+    margin-top: 5px;
+    font-size: 40px;
+    /* margin-right: 50px; */
+
+}
+
+.buttons-btn {
+    display: flex; 
+    margin-top: 13px;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.btns1 {
+    width: 120px;
+    height: 40px;
+    border-radius: 70px;
+    background-color: #007aff;
+    border: 1px solid #007aff;
+    font-size: 16px;
+    color: white;
+}
+
+.btns {
+    width: 120px;
+    height: 40px;
+    border-radius: 70px;
+    background-color: transparent;
+    border: 1px solid #007aff;
+    color: #007aff;
+    font-size: 16px;
+
+}
+
+.btns1:hover {
+    background-color: #0071e3;
+    cursor: pointer;
+
+}
+
+.btns:hover {
+    background-color: #007aff;
+    color: white;
+    cursor: pointer;
+}
+
+
+.hero-3-boxes {
+    display: flex;
+    padding: 10px 10px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+
+.box-1 {
+    /* margin-top: 8px; */
+    height: 480px;
+    width: 610px;
+    background-image: url(./assets/promo_ipadpro_avail__s271j89g8kii_small_2x.jpg);
+    background-size: cover;
+    border-radius: 8px;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    font-size: 13px;
+    
+}
+
+.sec3-cnt >h1 {
+    margin-top: 80px;
+    margin-left: 70px;
+    font-size: 40px;
+}
+
+.sec3-cnt >p {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* .btn1 {
+    width: 120px;
+    height: 40px;
+    margin-top: 10px;
+    border-radius: 70px;
+    background-color: #007aff;
+    border: 1px solid #007aff;
+    font-size: 16px;
+    color: white;
+} */
+
+.bts {
+    width: 80px;
+    height: 40px;
+    margin-top: 8px;
+    border-radius: 70px;
+    background-color: transparent;
+    border: 1px solid #007aff;
+    color: #007aff;
+    font-size: 16px;
+
+}
+
+.bts:hover {
+    background-color: #007aff;
+    color: white;
+    cursor: pointer;
+}
+
+
+
+.box-2 {
+    /* margin-top: 8px; */
+    height: 480px;
+    width: 610px;
+    background-image: url(./assets/promo_apple_intelligence_visual_intelligence__fz9rjall8kii_small_2x.jpg);
+    background-size: cover;
+    border-radius: 8px;
+
+}
+
+.box-3 {
+    height: 480px;
+    width: 610px;
+    margin-top: 10px;
+    background-image: url(./assets/promo_ipad_air__bfbxzvw65c02_small_2x.jpg);
+    background-size: cover;
+    border-radius: 8px;
+
+}
+
+
+.box-4 {
+    height: 480px;
+    width: 610px;
+    margin-top: 10px;
+    background-image: url(./assets/promo_airpods_pro_2_avail__vkitqi3okwie_small_2x.jpg);
+    background-size: cover;
+    border-radius: 8px;
+}
+
+.footer{
+    background-color: rgb(245 245 247);
+}
+/* .foot{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: small;
+    font-weight: thin;
+    padding-left: 100px;
+    padding-right: 100px;
+    justify-items: center;
+    line-height: 22px;
+}
+hr{
+    margin-left: 100px;
+    margin-right: 100px;
+} */
+.footer {
+  background-color: rgb(245, 245, 247);
+  padding: 20px 100px;
+  font-size: 14px;
+  color: #333;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin: 30px 0;
+}
+
+.footer-col {
+  width: 22%;
+  min-width: 200px;
+  margin-bottom: 20px;
+}
+
+.footer-col h4 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin: 6px 0;
+  color: #555;
+  cursor: pointer;
+}
+
+.footer-col ul li:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 12px;
+  color: #777;
+  margin-top: 15px;
+}
